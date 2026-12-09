@@ -1,6 +1,24 @@
-# MAN AB checker
+<p align="center">
+  <img src="assets/logo.png" alt="MAN AB checker" width="128" />
+</p>
 
-Internal local checker that compares a MAN Bestellunterlagen PDF with an Auftragsbestätigung (AB) PDF and writes review reports.
+<h1 align="center">MAN AB checker</h1>
+
+<p align="center">Internal local checker that compares a MAN Bestellunterlagen PDF with an Auftragsbestätigung (AB) PDF and writes review reports.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-n%2Fa-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -86,6 +104,8 @@ python cleanup_outputs.py --yes
 - OCR can confuse characters. `cleanup_outputs.py` without `--yes` does not delete. With `--yes` it deletes every non-kept file in the top level of the target directory, including PDFs and reports.
 - This repository has no `LICENSE` file.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -169,6 +189,8 @@ python cleanup_outputs.py --yes
 - Mehrere Fahrzeuge, Versionen oder Preise in einer PDF können nur den ersten Regex-Treffer liefern. Lasttabellen können nationale Zulassung, technische Last und „Technical Load Plus“ enthalten; verglichen wird der erste extrahierte Zahlenwert.
 - OCR kann Zeichen verwechseln. `cleanup_outputs.py` ohne `--yes` löscht nichts. Mit `--yes` löscht es jede nicht behaltene Datei in der obersten Ebene des Zielordners, einschließlich PDFs und Berichten.
 - Eine `LICENSE`-Datei ist nicht vorhanden.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
